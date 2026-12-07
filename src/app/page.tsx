@@ -56,7 +56,7 @@ function Hero() {
             No keys, <span className="mark">no payout.</span>
           </h1>
           <p className="mt-6 max-w-xl text-[1.12rem] leading-relaxed text-ink-2">
-            Pay your rent into escrow over Bitcoin Lightning. The flat locks the moment you pay, so nobody else can pay
+            Pay your rent into escrow, not into a stranger&apos;s account. The flat locks the moment you pay, so nobody else can pay
             for it on Kodi, and the landlord is paid only when you say you have the keys.
           </p>
           <div className="mt-9 lg:hidden">
@@ -396,10 +396,10 @@ async function Trust() {
 
 function Faq() {
   const qs = [
-    ["Bitcoin moves in price, and rent is in naira. Isn't that risky?", "Amounts are set in naira. A Safe Deposit is held only for days, until move-in, and the exchange rate is fixed when you pay. Rent Vault savings are shown in naira; a dollar-stable option is planned."],
+    ["Rent is in naira. What do I actually pay with?", "Amounts are always set in naira. Today you pay over Lightning, and the exchange rate is fixed the moment you pay. A Safe Deposit is held only for days, until move-in. Paying in USDC, a dollar-stable coin, is coming next, which suits Rent Vault savings best."],
     ["What if the landlord says they handed over the keys but didn't?", "Only your confirmation releases the money. A landlord can't release it. If you never got the keys, ask for a refund after the move-in date."],
     ["What if the tenant has the keys but never confirms?", "After the move-in date the landlord can open a dispute. Kodi's arbiter looks at the evidence and decides, and the decision is logged."],
-    ["Who holds the money?", "In this version, Kodi does, in its own Lightning wallet, with a public escrow ledger and a daily check that the wallet covers every naira held. The next step is a 2-of-3 multisig (tenant, landlord, arbiter) so no one party can move it alone."],
+    ["Who holds the money?", "In this version, Kodi does, with a public escrow ledger and a daily check that the wallet covers every naira held. Next, deposits in USDC will be held by a public smart contract on Stellar, so Kodi can't move a deposit on its own."],
     ["Can someone still fake a listing?", "Landlords are checked by Kodi (ID and phone) before their homes appear. Property title checks come later. A listing can be frozen at once if someone reports it."],
   ];
   return (

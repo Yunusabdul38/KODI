@@ -38,7 +38,8 @@ export default function AboutPage() {
           In this version, Kodi does: payments go to Kodi&apos;s Lightning wallet, connected through Nostr Wallet Connect
           with its own isolated balance. That is why every movement is public and the wallet is compared with the ledger
           every day on the <Link href="/ledger" className="font-semibold underline">escrow ledger</Link>. The
-          next step is a 2-of-3 multisig escrow (tenant, landlord, arbiter) so no single party can move a deposit.
+          next step is USDC on Stellar, held by a smart contract whose public rules say who gets paid and when, so
+          Kodi can&apos;t move a deposit on its own.
           Lightning hold invoices can&apos;t do this job: they can stay open for hours or days, while a deposit may wait
           weeks for move-in.
         </p>

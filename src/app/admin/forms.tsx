@@ -39,7 +39,7 @@ export function AdminSignIn({ demo, reviewerPassword }: { demo: boolean; reviewe
       {demo && <p className="text-[0.85rem] text-ink-3">Local default password: kodi-admin</p>}
       {reviewerPassword && (
         <ReviewerCard rows={[{ label: "Password", value: reviewerPassword }]} onFill={() => setValue(reviewerPassword)}>
-          <p>This site runs on Mutinynet test coins, so the arbiter password is shared for judging.</p>
+          <p>This site runs on Mutinynet test coins, so the arbiter password is shared for anyone trying Kodi.</p>
           <p>Sign in to verify landlords (including one you register yourself), decide disputes and check payouts.</p>
         </ReviewerCard>
       )}
