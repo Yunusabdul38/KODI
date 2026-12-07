@@ -4,7 +4,7 @@ import { network } from "./lightning";
 
 /**
  * Kodi's idea of "now". On mainnet it is the real time. On the test network
- * (and with the simulated wallet) an admin can skip ahead, so a reviewer can
+ * (and with the simulated wallet) an admin can skip ahead, so a tester can
  * see a move-in date pass, a 48-hour refund window close, or a Rent Vault fall
  * due without waiting days. Payment timestamps always stay real.
  */

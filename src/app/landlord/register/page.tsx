@@ -34,12 +34,12 @@ async function Form() {
       {reviewer?.arbiterPassword && (
         <div className="mb-8 rounded-[20px] border border-amber/30 bg-amber-soft p-5">
           <p className="flex items-center gap-2 text-[0.82rem] font-semibold uppercase tracking-wide text-amber">
-            <FlaskConicalIcon className="size-4" aria-hidden /> For reviewers · test network only
+            <FlaskConicalIcon className="size-4" aria-hidden /> For testers · test network only
           </p>
           <p className="mt-2 text-[0.95rem] text-ink-2">
             Made-up details are fine here, and no email is sent. After you register, open the{" "}
             <Link href="/admin" className="font-semibold underline underline-offset-4">arbiter page</Link>, sign in with the
-            reviewer password shown there and verify your account. Then sign in as your landlord and list a home.
+            password shown there and verify your account. Then sign in as your landlord and list a home.
           </p>
         </div>
       )}

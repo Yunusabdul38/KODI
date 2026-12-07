@@ -7,7 +7,7 @@ export interface ReviewerLogins {
 }
 
 /**
- * Sign-ins shown on the page for hackathon reviewers. Test network only, and
+ * Sign-ins shown on the page for testers. Test network only, and
  * only with SHOW_REVIEWER_LOGINS=true: a mainnet deploy never shows them.
  */
 export function reviewerLogins(): ReviewerLogins | null {

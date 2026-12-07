@@ -41,7 +41,7 @@ export function SiteFooter() {
           </p>
           <p className="mt-6 inline-flex items-center gap-2 rounded-full border border-white/15 px-3.5 py-1.5 text-[0.85rem] text-forest-muted">
             <span className="size-1.5 rounded-full bg-laterite" aria-hidden="true" />
-            Lightning · public ledger · one deposit per home
+            Escrow · public ledger · one deposit per home
           </p>
         </div>
         <div className="grid grid-cols-2 gap-10 sm:grid-cols-3">
