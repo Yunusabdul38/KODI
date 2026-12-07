@@ -1,6 +1,7 @@
 # Kodi
 
-**No keys, no payout.** Rent escrow for Lagos over Bitcoin Lightning.
+**No keys, no payout.** Rent escrow for Lagos. Payments run over Bitcoin Lightning today, and USDC on Stellar
+is next.
 
 Renting in Lagos often means paying a year or more up front to people you can't verify. In one 2025 case,
 more than 15 people paid for the same flats. Kodi fixes two things:
@@ -14,8 +15,12 @@ more than 15 people paid for the same flats. Kodi fixes two things:
   The private vault page needs the tenant's PIN. The landlord watches progress on a read-only link, family can
   top up from anywhere, and on the due date Kodi pays the landlord.
 
-Everything runs on Mutinynet, Bitcoin's test network. Amounts are in naira; on the test network they're
+For now everything runs on Mutinynet, Bitcoin's test network. Amounts are in naira; on the test network they're
 converted at 1/1000 of the real rate, so a real Lagos rent fits in free test coins.
+
+- Live (test network): https://kodi-six.vercel.app
+- Escrow ledger: https://kodi-six.vercel.app/ledger
+- What's built, what's next, and USDC on Stellar: [ROADMAP.md](ROADMAP.md)
 
 ## Get it running
 
@@ -143,15 +148,18 @@ always rendered as text. The public unit check (`/api/units/KD-…`) returns no 
 
 ## Roadmap
 
-- **Custody:** the escrow is held by Kodi in this version, with a public escrow ledger and a daily reserve check.
-  The next step is a 2-of-3 multisig (tenant, landlord, arbiter). Lightning hold invoices can't do this job:
+The full plan, month by month, is in [ROADMAP.md](ROADMAP.md).
+
+- **Custody:** the Lightning escrow is held by Kodi, with a public escrow ledger and a daily reserve check.
+  The next step is a second rail, USDC on Stellar, held by a Soroban smart contract that Kodi can't move money
+  out of. Design: [docs/stellar-escrow.md](docs/stellar-escrow.md). Lightning hold invoices can't do this job:
   they stay open for hours or days, while a deposit can wait weeks for move-in.
 - **Property title checks:** landlords are verified by ID and phone, not land-registry records.
 - **Naira payouts** to bank accounts (planned through a licensed partner such as Bitnob).
 - **Photo uploads** (listings use stock photos) and **evidence uploads** in disputes.
 - **Email** is only logged to the server console without `RESEND_API_KEY`; the app tells tenants to copy their
   private links.
-- **A dollar-stable balance** for Rent Vaults.
+- **A dollar-stable balance** for Rent Vaults, which the USDC rail provides.
 
 ## Code map
 
@@ -164,3 +172,12 @@ always rendered as text. The public unit check (`/api/units/KD-…`) returns no 
 - `scripts/wallet.ts`, `infra/testnet/`: the test wallet and its commands
 
 Photos are from Unsplash (credits on `/about`). Sources for the rental facts are linked on `/about`.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md), the [code of conduct](CODE_OF_CONDUCT.md), and [SECURITY.md](SECURITY.md) for
+reporting vulnerabilities privately.
+
+## License
+
+Apache License 2.0. See [LICENSE](LICENSE).
