@@ -2,6 +2,7 @@
   "name": "kodi",
   "version": "0.1.0",
   "private": true,
+  "license": "Apache-2.0",
   "scripts": {
     "wallet": "tsx scripts/wallet.ts",
     "dev": "next dev -p 3100",
